@@ -12,38 +12,107 @@
 </div>
 
   ---
-## 📌 Project Overview
+<div align="center">
 
-This project implements an **image classification system using a Convolutional Neural Network (CNN)** with **TensorFlow and Keras**. The model is trained on the **Fashion-MNIST dataset**, which contains grayscale images representing different types of clothing and fashion items.
+# 👕 Fashion-MNIST Image Classification Using CNN
 
-The project demonstrates the complete machine learning workflow, including **dataset loading, image visualization, class distribution analysis, image normalization, CNN model development, model training, learning-curve analysis, prediction, and confusion-matrix evaluation**.
+### Image Visualization • CNN Feature Learning • Deep Learning • Multiclass Classification
+
+<p>
+<img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/Keras-Neural%20Networks-red?style=for-the-badge&logo=keras&logoColor=white" />
+<img src="https://img.shields.io/badge/CNN-Computer%20Vision-purple?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Jupyter-Notebook-orange?style=for-the-badge&logo=jupyter&logoColor=white" />
+</p>
+
+<p>
+<a href="https://github.com/shahidazam2020-oss/Fashion-MNIST-images-visualization-CNN-feature-extraction-classification-">
+<img src="https://img.shields.io/badge/View%20Repository-GitHub-black?style=for-the-badge&logo=github" />
+</a>
+<a href="https://github.com/shahidazam2020-oss/Fashion-MNIST-images-visualization-CNN-feature-extraction-classification-/stargazers">
+<img src="https://img.shields.io/badge/Star%20Project-⭐-yellow?style=for-the-badge" />
+</a>
+<a href="https://github.com/shahidazam2020-oss/Fashion-MNIST-images-visualization-CNN-feature-extraction-classification-/fork">
+<img src="https://img.shields.io/badge/Fork%20Repository-Contribute-blue?style=for-the-badge&logo=github" />
+</a>
+</p>
+
+**A deep learning project exploring fashion image recognition through Convolutional Neural Networks and TensorFlow/Keras.**
+
+</div>
 
 ---
 
-## 🎯 Project Objective
+## 📌 Table of Contents
 
-**The main objective of this project is to develop a deep learning model capable of automatically recognizing and classifying fashion images into their corresponding categories.**
-
-The model classifies images into **10 different categories**:
-
-1. T-shirt/top
-2. Trouser
-3. Pullover
-4. Dress
-5. Coat
-6. Sandal
-7. Shirt
-8. Sneaker
-9. Bag
-10. Ankle boot
-
-**These class names are explicitly defined in the project notebook.**
+- [📖 Project Overview](#-project-overview)
+- [🎯 Project Objectives](#-project-objectives)
+- [📊 Dataset Information](#-dataset-information)
+- [👕 Fashion-MNIST Classes](#-fashion-mnist-classes)
+- [🛠️ Technologies and Libraries](#️-technologies-and-libraries)
+- [⚙️ Data Preprocessing](#️-data-preprocessing)
+- [🧠 CNN Architecture](#-cnn-architecture)
+- [🔍 Feature Learning and Extraction](#-feature-learning-and-extraction)
+- [🚀 Model Training](#-model-training)
+- [📈 Model Evaluation](#-model-evaluation)
+- [📊 Visualization and Analysis](#-visualization-and-analysis)
+- [📂 Repository Structure](#-repository-structure)
+- [💻 Installation and Setup](#-installation-and-setup)
+- [▶️ How to Run](#️-how-to-run)
+- [⚠️ Limitations](#️-limitations)
+- [🔮 Future Improvements](#-future-improvements)
+- [👨‍💻 About the Developer](#-about-the-developer)
+- [🤝 Contributions](#-contributions)
+- [📜 License](#-license)
 
 ---
 
-## 📊 Dataset
+## 📖 Project Overview
 
-The project uses the **Fashion-MNIST dataset**, loaded directly through TensorFlow/Keras.
+**Fashion-MNIST Image Classification Using CNN** is a deep learning project that implements a Convolutional Neural Network (CNN) to recognize and classify clothing images into ten different fashion categories.
+
+The project uses the Fashion-MNIST dataset, a popular benchmark dataset for computer vision and image classification research.
+
+Developed using Python, TensorFlow, and Keras, the project demonstrates an end-to-end deep learning workflow, including:
+
+- Fashion image visualization.
+- Dataset and class distribution analysis.
+- Image preprocessing and normalization.
+- CNN model development.
+- Automatic feature learning through convolutional layers.
+- Model training and validation.
+- Learning curve visualization.
+- Image prediction and classification.
+- Confusion matrix evaluation.
+- Comparison of model performance.
+
+The main purpose is to explore how deep learning models can automatically learn visual patterns and use them to recognize different clothing categories.
+
+---
+
+## 🎯 Project Objectives
+
+The primary objectives of this project are:
+
+1. Understand the Fashion-MNIST dataset and its structure.
+2. Visualize grayscale fashion images.
+3. Examine the distribution of images across different classes.
+4. Apply image normalization before CNN training.
+5. Design and implement a CNN architecture.
+6. Learn visual features using convolutional layers.
+7. Train a multiclass image classification model.
+8. Analyze training and validation accuracy.
+9. Evaluate model performance using a confusion matrix.
+10. Compare model learning behavior across experiments.
+
+---
+
+## 📊 Dataset Information
+
+This project uses the **Fashion-MNIST dataset**, which contains grayscale images of clothing and fashion products.
+
+The dataset is loaded directly through TensorFlow/Keras.
 
 ```python
 from tensorflow.keras.datasets import fashion_mnist
@@ -51,51 +120,153 @@ from tensorflow.keras.datasets import fashion_mnist
 (train_images, train_labels), (test_images, test_labels) = fashion_mnist.load_data()
 ```
 
-The images are grayscale and have a resolution of **28 × 28 pixels**.
+### Dataset Specifications
 
-## The notebook also visualizes randomly selected images and examines the distribution of images across the different classes.
+| Attribute | Description |
+|---|---|
+| Dataset | Fashion-MNIST |
+| Image Type | Grayscale |
+| Image Resolution | 28 × 28 pixels |
+| Number of Classes | 10 |
+| Training Images | 60,000 |
+| Testing Images | 10,000 |
+| Image Format | NumPy arrays |
+| Task | Multiclass classification |
 
-## 🧹 Data Preprocessing
+### Dataset Visualization
 
-Before training the CNN, the image pixel values are normalized by dividing them by **255.0**.
+The notebook visualizes randomly selected images to provide an understanding of the dataset and its clothing categories.
+
+It also examines the distribution of images across the ten classes.
+
+---
+
+## 👕 Fashion-MNIST Classes
+
+The model classifies images into the following ten categories:
+
+| Class ID | Fashion Category |
+|---:|---|
+| 0 | T-shirt / Top |
+| 1 | Trouser |
+| 2 | Pullover |
+| 3 | Dress |
+| 4 | Coat |
+| 5 | Sandal |
+| 6 | Shirt |
+| 7 | Sneaker |
+| 8 | Bag |
+| 9 | Ankle Boot |
+
+These categories represent different types of clothing and fashion accessories.
+
+---
+
+## 🛠️ Technologies and Libraries
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| TensorFlow | Deep learning framework |
+| Keras | Neural network development |
+| NumPy | Numerical operations |
+| Matplotlib | Image and learning curve visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Confusion matrix evaluation |
+| Jupyter Notebook | Interactive development environment |
+
+---
+
+## ⚙️ Data Preprocessing
+
+Image preprocessing is an important step before training a deep learning model.
+
+The project applies normalization to scale image pixel values.
+
+### Image Normalization
+
+Original grayscale pixel values range from 0 to 255.
+
+The notebook normalizes the images by dividing each pixel value by 255.
 
 ```python
 train_images = train_images / 255.0
 test_images = test_images / 255.0
 ```
 
-**This converts the pixel values from the original 0–255 range to a normalized range between 0 and 1.**
+### Normalization Benefits
 
-**The notebook also performs a second normalized-model experiment to compare the training and validation performance.**
+- Converts pixel values into a range between 0 and 1.
+- Provides a consistent input scale.
+- Helps improve numerical stability during training.
+- Supports more effective neural network optimization.
 
----
-
-## 🧠 CNN Model Architecture
-
-The project uses a **Convolutional Neural Network (CNN)** implemented with TensorFlow/Keras.
-
-**The architecture consists of:**
-
-* **Conv2D layer** with 32 filters
-* **MaxPooling2D layer**
-* **Conv2D layer** with 64 filters
-* **MaxPooling2D layer**
-* **Conv2D layer** with 64 filters
-* **Flatten layer**
-* **Dense layer** with 64 neurons
-* **Output Dense layer** with 10 neurons
-* **ReLU activation** for hidden layers
-* **Softmax activation** for the final classification layer
-
-The model is compiled using the **Adam optimizer**, sparse categorical cross-entropy loss, and accuracy as the evaluation metric.
-
-The model is trained for **10 epochs** using the training dataset and validation data.
+The notebook also includes a second normalized-model experiment to compare training and validation behavior.
 
 ---
 
-## 📈 Model Training
+## 🧠 CNN Architecture
 
-The CNN is trained using:
+The project implements a Convolutional Neural Network using TensorFlow/Keras.
+
+CNNs are particularly useful for image classification because they can automatically learn spatial features from image data.
+
+### Model Architecture
+
+| Layer | Configuration | Purpose |
+|---|---|---|
+| Input | 28 × 28 grayscale image | Receives image data |
+| Conv2D | 32 filters | Learns initial visual features |
+| MaxPooling2D | Pooling operation | Reduces spatial dimensions |
+| Conv2D | 64 filters | Learns deeper features |
+| MaxPooling2D | Pooling operation | Reduces feature dimensions |
+| Conv2D | 64 filters | Learns additional image patterns |
+| Flatten | Feature vector | Converts feature maps into a vector |
+| Dense | 64 neurons | Performs classification learning |
+| Output Dense | 10 neurons | Produces class scores |
+
+### Activation Functions
+
+- **ReLU:** Used in hidden layers to introduce non-linearity.
+- **Softmax:** Used in the output layer to produce class probabilities.
+
+### Model Compilation
+
+The model uses:
+
+| Configuration | Value |
+|---|---|
+| Optimizer | Adam |
+| Loss Function | Sparse Categorical Crossentropy |
+| Evaluation Metric | Accuracy |
+| Training Epochs | 10 |
+
+---
+
+## 🔍 Feature Learning and Extraction
+
+One of the important characteristics of CNNs is their ability to learn visual features automatically.
+
+During training, convolutional layers learn patterns that help distinguish different fashion categories.
+
+### Feature Learning Process
+
+1. Initial convolutional layers identify basic visual patterns.
+2. Deeper convolutional layers learn more complex patterns.
+3. Pooling operations reduce spatial dimensions.
+4. Flattening converts learned feature maps into a vector.
+5. Dense layers use the learned representation for classification.
+6. The output layer predicts one of the ten fashion categories.
+
+This demonstrates the role of convolutional feature learning in image classification.
+
+---
+
+## 🚀 Model Training
+
+The CNN model is trained using the Fashion-MNIST training dataset.
+
+The notebook uses the following training configuration:
 
 ```python
 model.fit(
@@ -106,259 +277,277 @@ model.fit(
 )
 ```
 
-**During training, the notebook stores the training history, including:**
+### Training Parameters
 
-* Training accuracy
-* Validation accuracy
-* Training loss
-* Validation loss
+| Parameter | Configuration |
+|---|---|
+| Training Dataset | Fashion-MNIST |
+| Epochs | 10 |
+| Optimizer | Adam |
+| Loss Function | Sparse Categorical Crossentropy |
+| Validation Data | Test images and labels |
+| Evaluation Metric | Accuracy |
 
-**This information is later used to visualize the learning curves.**
+During training, the model records:
 
----
+- Training accuracy.
+- Validation accuracy.
+- Training loss.
+- Validation loss.
 
-## 📉 Learning Curve Analysis
-
-**The project generates learning curves to monitor model performance during training.**
-
-Two major plots are produced:
-
-### Training & Validation Loss
-
-This plot helps analyze how the model's loss changes across training epochs.
-
-### Training & Validation Accuracy
-
-This plot shows how accurately the model performs on the training and validation datasets throughout training.
-
-The notebook includes a dedicated function for visualizing these learning curves.
+These values are used to visualize model learning behavior.
 
 ---
 
-## 🔍 Model Prediction
+## 📈 Model Evaluation
 
-**After training, the CNN is used to predict the classes of the test images.**
+The project evaluates classification performance using several techniques.
 
-**The predicted probabilities are converted into predicted class labels using `argmax`.**
+### 1. Accuracy Analysis
 
-```python
-test_predictions = model.predict(test_images)
-test_predictions_labels = np.argmax(test_predictions, axis=1)
-```
+Accuracy measures the proportion of correctly classified images.
 
-**The predicted labels are then compared with the actual test labels.**
+### 2. Loss Analysis
 
----
+Loss values help monitor how prediction errors change during training.
 
-## 📊 Confusion Matrix
+### 3. Learning Curves
 
-A **confusion matrix** is generated to evaluate the classification performance of the CNN.
+The notebook generates:
 
-It provides a detailed view of:
+- Training accuracy versus validation accuracy.
+- Training loss versus validation loss.
 
-* Correctly classified images
-* Incorrectly classified images
-* Confusion between different fashion categories
+These plots help examine model convergence and potential overfitting.
 
-**The project uses a heatmap to visualize the confusion matrix, with the 10 Fashion-MNIST classes displayed on both axes.**
+### 4. Confusion Matrix
 
-**This is particularly useful for identifying categories that the CNN finds difficult to distinguish, such as visually similar clothing items.**
+A confusion matrix provides a detailed comparison between actual and predicted class labels.
 
----
+It helps identify:
 
-## 🔄 Model Comparison
+- Correctly classified fashion images.
+- Incorrect predictions.
+- Categories that the model frequently confuses.
+- Differences in classification performance across classes.
 
-**The notebook also creates a second CNN model using the normalized image data.**
+The project visualizes the confusion matrix using a Seaborn heatmap.
 
-**The performance of the original and normalized models is compared using:**
+### 5. Model Comparison
 
-* Training accuracy
-* Validation accuracy
-* Training loss
-* Validation loss
+The notebook also compares the original and normalized-model experiments through their training and validation accuracy and loss.
 
-**The project therefore demonstrates how preprocessing can be evaluated by comparing model learning behavior and performance.**
+**Note:** Actual numerical performance results should be added after running the notebook and verifying its final outputs.
 
 ---
 
-## 🛠️ Technologies Used
+## 📊 Visualization and Analysis
 
-* **Python**
-* **TensorFlow**
-* **Keras**
-* **NumPy**
-* **Scikit-learn**
-* **Matplotlib**
-* **Seaborn**
-* **Convolutional Neural Networks (CNN)**
-* **Jupyter Notebook**
+The project includes several visualization components.
 
-**The notebook imports TensorFlow, NumPy, Scikit-learn's confusion-matrix functionality, Seaborn, and Matplotlib.**
+| Visualization | Purpose |
+|---|---|
+| Random Image Samples | Display Fashion-MNIST examples |
+| Class Distribution | Examine the distribution of categories |
+| Training Accuracy | Track model accuracy |
+| Validation Accuracy | Monitor validation performance |
+| Training Loss | Analyze optimization progress |
+| Validation Loss | Examine generalization behavior |
+| Confusion Matrix | Analyze classification errors |
 
----
-
-## 💡 Use of This Project
-
-**This software/project can be used for:**
-
-* 👕 Automatic clothing image classification
-* 🤖 Demonstrating computer vision using deep learning
-* 🧠 Learning CNN architecture and image classification
-* 📊 Evaluating multiclass classification models
-* 🎓 Academic machine learning and deep learning projects
-* 🔬 Experimenting with image preprocessing techniques
-* 📚 Understanding model training and validation
-* 🖼️ Building a foundation for more advanced image-recognition applications
+These visualizations make the model's learning process easier to understand and interpret.
 
 ---
 
-## ⭐ Key Features
+## 📂 Repository Structure
 
-* ✅ Fashion-MNIST dataset loading
-* ✅ Random image visualization
-* ✅ Class distribution visualization
-* ✅ Image normalization
-* ✅ CNN-based image classification
-* ✅ 10-class fashion recognition
-* ✅ Model training for 10 epochs
-* ✅ Training and validation accuracy analysis
-* ✅ Training and validation loss analysis
-* ✅ Test-set prediction
-* ✅ Confusion matrix visualization
-* ✅ Comparison of model performance
-
----
-
-## 📁 Project Structure
+The repository currently contains the following main files:
 
 ```text
-Fashion-MNIST/
+Fashion-MNIST-images-visualization-CNN-feature-extraction-classification-/
 │
 ├── Fashion MNIST.ipynb
+│
+├── __MACOSX/
+│   └── Assignment/
+│
 └── README.md
 ```
 
----
+### File Description
 
-## 🚀 How to Run
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-### 2. Install Required Libraries
-
-```bash
-pip install tensorflow numpy matplotlib seaborn scikit-learn
-```
-
-### 3. Open the Notebook
-
-Open:
-
-```text
-Fashion MNIST.ipynb
-```
-
-using **Jupyter Notebook**, **JupyterLab**, or **Google Colab**.
-
-### 4. Run the Cells
-
-**Execute the notebook cells sequentially to:**
-
-1. Load Fashion-MNIST
-2. Visualize sample images
-3. Analyze class distribution
-4. Normalize the images
-5. Build the CNN
-6. Train the model
-7. Plot learning curves
-8. Generate predictions
-9. Create the confusion matrix
-10. Compare model performance
+| File | Description |
+|---|---|
+| `Fashion MNIST.ipynb` | Main notebook containing dataset visualization, preprocessing, CNN implementation, training, and evaluation |
+| `README.md` | Project documentation |
+| `__MACOSX/` | macOS-generated auxiliary files |
 
 ---
 
-## 🎓 Learning Outcomes
+## 💻 Installation and Setup
 
-**This project demonstrates practical experience with:**
+### Requirements
 
-* Deep learning
-* Convolutional Neural Networks
-* Image preprocessing
-* Multiclass classification
-* TensorFlow/Keras
-* Model training and validation
-* Performance visualization
-* Confusion-matrix analysis
-* Computer vision fundamentals
+- Python 3.x
+- Jupyter Notebook or JupyterLab
+- TensorFlow
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/shahidazam2020-oss/Fashion-MNIST-images-visualization-CNN-feature-extraction-classification-.git
+```
+
+### Step 2: Navigate to the Project
+
+```bash
+cd Fashion-MNIST-images-visualization-CNN-feature-extraction-classification-
+```
+
+### Step 3: Install Required Libraries
+
+```bash
+pip install tensorflow numpy matplotlib seaborn scikit-learn jupyter
+```
+
+### Step 4: Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+---
+
+## ▶️ How to Run
+
+1. Clone the repository.
+2. Install the required Python libraries.
+3. Open Jupyter Notebook.
+4. Open `Fashion MNIST.ipynb`.
+5. Execute the notebook cells sequentially.
+6. Load and visualize the dataset.
+7. Perform preprocessing and normalization.
+8. Build and train the CNN.
+9. Generate learning curves.
+10. Evaluate predictions using the confusion matrix.
+
+The Fashion-MNIST dataset is downloaded through TensorFlow/Keras when it is not already available locally.
+
+---
+
+## ⚠️ Limitations
+
+Some limitations of the current implementation include:
+
+- The model uses a relatively simple CNN architecture.
+- The images have a low resolution of 28 × 28 pixels.
+- Training is limited to ten epochs.
+- The project does not currently implement extensive hyperparameter optimization.
+- The notebook uses the test dataset as validation data during training, which can compromise an unbiased final evaluation.
+- No independent performance benchmark against advanced CNN architectures is included.
+
+### Important Evaluation Recommendation
+
+For a more reliable experimental setup, divide the original training data into training and validation subsets.
+
+Keep the official Fashion-MNIST test dataset separate and use it only for final evaluation.
+
+This helps prevent information from the test set influencing model development.
+
+---
+
+## 🔮 Future Improvements
+
+Potential improvements include:
+
+- [ ] Add a dedicated validation dataset.
+- [ ] Evaluate the final model on an untouched test dataset.
+- [ ] Add precision, recall, and F1-score.
+- [ ] Compare CNN performance with traditional machine learning classifiers.
+- [ ] Experiment with deeper CNN architectures.
+- [ ] Implement dropout and batch normalization.
+- [ ] Perform hyperparameter optimization.
+- [ ] Add model architecture visualization.
+- [ ] Save the trained model for future predictions.
+- [ ] Develop an interactive fashion image classification application.
+- [ ] Add Grad-CAM or feature map visualization.
+- [ ] Include actual output screenshots and performance results.
 
 ---
 
 ## 👨‍💻 About the Developer
 
-**Shahid Azam**
+### Shahid Azam
 
-**MS Computer Science Student**
-**Specialization in Artificial Intelligence**
+**Computer Science | Artificial Intelligence | Machine Learning | Deep Learning**
 
-Institute of Management Sciences, Peshawar, Pakistan
+MS Computer Science with specialization in Artificial Intelligence  
+Institute of Management Sciences, Peshawar, Pakistan.
 
-I enjoy building complete software systems—from networking and operating system concepts to backend architecture, machine learning, and distributed systems.
+My interests include artificial intelligence, machine learning, deep learning, computer vision, Python development, and research-oriented computing projects.
 
-- 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
-- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
-- 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
-- 📬 **Contact:** shahidazam2020@gmail.com
-- <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
-
-📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
-
+This project represents practical exploration of CNN-based feature learning and multiclass image classification.
 
 ---
-# 🤝 Connect With Me
+
+## 🌐 Connect With Me
 
 <p align="center">
 <a href="https://github.com/shahidazam2020-oss">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
 </a>
-    
 <a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
 </a>
-
-<a href="mailto:shahidazam2020@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://www.researchgate.net/profile/Shahid-Azam-5">
+<img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate" />
 </a>
-
+<a href="https://orcid.org/0009-0001-6825-8863">
+<img src="https://img.shields.io/badge/ORCID-Profile-green?style=for-the-badge&logo=orcid" />
+</a>
 </p>
 
 ---
-# ⭐ If You Find This Project Useful
 
-If this project helps you understand machine learning for healthcare prediction, consider:
+## 🤝 Contributions
 
-⭐ **Starring the repository**
+Contributions, suggestions, and improvements are welcome.
 
-🍴 **Forking the project**
+To contribute:
 
-🐛 **Opening an issue**
+1. Fork the repository.
+2. Create a new branch.
+3. Implement your changes.
+4. Submit a pull request.
 
-💡 **Sharing suggestions**
-
-🤝 **Contributing improvements**
-
----
-# ⭐ Support
-If you find this project useful for **learning, research, or machine-learning practice**, consider giving the repository a ⭐.
-Your feedback, suggestions, and contributions are welcome.
-<p align="center">
-**🧠 Learn • 💻 Build • 📊 Analyze • 🤖 Experiment • 🚀 Improve**
-</p>
+You can also report issues or suggest improvements through GitHub Issues.
 
 ---
-<p align="center">
- <strong>Made with ❤️ by Shahid Azam</strong>
-</p>
+
+## 📜 License
+
+No dedicated license file is currently listed in this repository.
+
+Please contact the repository owner before redistributing or reusing the project.
+
+---
+
+<div align="center">
+
+### ⭐ Support This Project
+
+If you find this project useful:
+
+**⭐ Star the Repository | 🍴 Fork the Project | 💬 Share Your Feedback**
+
+---
+
+**Built with Python, TensorFlow, Keras, and CNNs.**
+
+*Exploring computer vision through deep learning.*
+
+</div>
