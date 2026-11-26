@@ -1,4 +1,3 @@
-# 👕 Fashion-MNIST Image Classification Using CNN
 <div align="center">
   <a href="https://github.com/shahidazam2020-oss/Fashion-MNIST-images-visualization-CNN-feature-extraction-classification-/stargazers">
     <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Fashion-MNIST-images-visualization-CNN-feature-extraction-classification-?style=social&cacheSeconds=60" alt="GitHub Stars">
