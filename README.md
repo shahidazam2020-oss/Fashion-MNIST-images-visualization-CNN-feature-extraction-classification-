@@ -134,7 +134,7 @@ from tensorflow.keras.datasets import fashion_mnist
 
 ### Dataset Visualization
 
-The notebook visualizes randomly selected images to provide an understanding of the dataset and its clothing categories.
+**The notebook visualizes randomly selected images to provide an understanding of the dataset and its clothing categories.**
 
 It also examines the distribution of images across the ten classes.
 
