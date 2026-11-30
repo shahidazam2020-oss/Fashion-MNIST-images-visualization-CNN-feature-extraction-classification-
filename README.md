@@ -304,7 +304,7 @@ model.fit(
 
 ### 1. Accuracy Analysis
 
-Accuracy measures the proportion of correctly classified images.
+**Accuracy measures the proportion of correctly classified images.**
 
 ### 2. Loss Analysis
 
