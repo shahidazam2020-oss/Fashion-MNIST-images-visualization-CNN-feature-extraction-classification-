@@ -186,7 +186,7 @@ from tensorflow.keras.datasets import fashion_mnist
 
 **Original grayscale pixel values range from 0 to 255.**
 
-The notebook normalizes the images by dividing each pixel value by 255.
+**The notebook normalizes the images by dividing each pixel value by 255.**
 
 ```python
 train_images = train_images / 255.0
