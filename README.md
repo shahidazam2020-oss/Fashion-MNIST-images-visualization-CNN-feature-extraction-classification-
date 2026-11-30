@@ -111,7 +111,7 @@
 
 This project uses the **Fashion-MNIST dataset**, which contains grayscale images of clothing and fashion products.
 
-The dataset is loaded directly through TensorFlow/Keras.
+**The dataset is loaded directly through TensorFlow/Keras.**
 
 ```python
 from tensorflow.keras.datasets import fashion_mnist
