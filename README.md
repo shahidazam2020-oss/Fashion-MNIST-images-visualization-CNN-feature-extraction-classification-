@@ -71,7 +71,7 @@
 
 **Fashion-MNIST Image Classification Using CNN** is a deep learning project that implements a Convolutional Neural Network (CNN) to recognize and classify clothing images into ten different fashion categories.
 
-The project uses the Fashion-MNIST dataset, a popular benchmark dataset for computer vision and image classification research.
+**The project uses the Fashion-MNIST dataset, a popular benchmark dataset for computer vision and image classification research.**
 
 Developed using Python, TensorFlow, and Keras, the project demonstrates an end-to-end deep learning workflow, including:
 
