@@ -200,7 +200,7 @@ test_images = test_images / 255.0
 - Helps improve numerical stability during training.
 - Supports more effective neural network optimization.
 
-The notebook also includes a second normalized-model experiment to compare training and validation behavior.
+**The notebook also includes a second normalized-model experiment to compare training and validation behavior.**
 
 ---
 
