@@ -317,7 +317,7 @@ The notebook generates:
 - Training accuracy versus validation accuracy.
 - Training loss versus validation loss.
 
-These plots help examine model convergence and potential overfitting.
+**These plots help examine model convergence and potential overfitting.**
 
 ### 4. Confusion Matrix
 
