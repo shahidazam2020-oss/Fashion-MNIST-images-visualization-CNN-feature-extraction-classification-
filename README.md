@@ -265,7 +265,7 @@ The model uses:
 
 **The CNN model is trained using the Fashion-MNIST training dataset.**
 
-The notebook uses the following training configuration:
+**The notebook uses the following training configuration:**
 
 ```python
 model.fit(
