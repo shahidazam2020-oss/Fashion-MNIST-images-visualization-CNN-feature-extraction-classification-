@@ -308,7 +308,7 @@ model.fit(
 
 ### 2. Loss Analysis
 
-Loss values help monitor how prediction errors change during training.
+**Loss values help monitor how prediction errors change during training.**
 
 ### 3. Learning Curves
 
