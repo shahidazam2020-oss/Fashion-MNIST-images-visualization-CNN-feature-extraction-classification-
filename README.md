@@ -246,7 +246,7 @@ The model uses:
 
 **One of the important characteristics of CNNs is their ability to learn visual features automatically.**
 
-During training, convolutional layers learn patterns that help distinguish different fashion categories.
+**During training, convolutional layers learn patterns that help distinguish different fashion categories.**
 
 ### Feature Learning Process
 
