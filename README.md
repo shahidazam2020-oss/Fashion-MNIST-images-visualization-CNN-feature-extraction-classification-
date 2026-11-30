@@ -257,7 +257,7 @@ The model uses:
 5. Dense layers use the learned representation for classification.
 6. The output layer predicts one of the ten fashion categories.
 
-This demonstrates the role of convolutional feature learning in image classification.
+**This demonstrates the role of convolutional feature learning in image classification.**
 
 ---
 
