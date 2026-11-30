@@ -157,7 +157,7 @@ from tensorflow.keras.datasets import fashion_mnist
 | 8 | Bag |
 | 9 | Ankle Boot |
 
-These categories represent different types of clothing and fashion accessories.
+**These categories represent different types of clothing and fashion accessories.**
 
 ---
 
