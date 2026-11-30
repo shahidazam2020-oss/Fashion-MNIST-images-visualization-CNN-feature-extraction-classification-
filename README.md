@@ -263,7 +263,7 @@ The model uses:
 
 ## 🚀 Model Training
 
-The CNN model is trained using the Fashion-MNIST training dataset.
+**The CNN model is trained using the Fashion-MNIST training dataset.**
 
 The notebook uses the following training configuration:
 
