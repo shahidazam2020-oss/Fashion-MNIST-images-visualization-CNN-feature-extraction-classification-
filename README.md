@@ -86,7 +86,7 @@
 - Confusion matrix evaluation.
 - Comparison of model performance.
 
-The main purpose is to explore how deep learning models can automatically learn visual patterns and use them to recognize different clothing categories.
+**The main purpose is to explore how deep learning models can automatically learn visual patterns and use them to recognize different clothing categories.**
 
 ---
 
