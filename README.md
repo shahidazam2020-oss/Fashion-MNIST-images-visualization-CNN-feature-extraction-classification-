@@ -142,7 +142,7 @@ from tensorflow.keras.datasets import fashion_mnist
 
 ## 👕 Fashion-MNIST Classes
 
-The model classifies images into the following ten categories:
+**The model classifies images into the following ten categories:**
 
 | Class ID | Fashion Category |
 |---:|---|
