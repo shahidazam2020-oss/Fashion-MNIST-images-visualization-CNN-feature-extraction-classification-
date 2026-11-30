@@ -178,7 +178,7 @@ from tensorflow.keras.datasets import fashion_mnist
 
 ## ⚙️ Data Preprocessing
 
-Image preprocessing is an important step before training a deep learning model.
+**Image preprocessing is an important step before training a deep learning model.**
 
 The project applies normalization to scale image pixel values.
 
