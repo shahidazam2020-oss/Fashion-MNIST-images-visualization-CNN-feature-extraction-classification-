@@ -73,7 +73,7 @@
 
 **The project uses the Fashion-MNIST dataset, a popular benchmark dataset for computer vision and image classification research.**
 
-Developed using Python, TensorFlow, and Keras, the project demonstrates an end-to-end deep learning workflow, including:
+**Developed using Python, TensorFlow, and Keras, the project demonstrates an end-to-end deep learning workflow, including:**
 
 - Fashion image visualization.
 - Dataset and class distribution analysis.
