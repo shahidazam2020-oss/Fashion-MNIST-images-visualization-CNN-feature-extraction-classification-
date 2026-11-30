@@ -321,7 +321,7 @@ model.fit(
 
 ### 4. Confusion Matrix
 
-A confusion matrix provides a detailed comparison between actual and predicted class labels.
+**A confusion matrix provides a detailed comparison between actual and predicted class labels.**
 
 It helps identify:
 
