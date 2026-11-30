@@ -312,7 +312,7 @@ model.fit(
 
 ### 3. Learning Curves
 
-The notebook generates:
+**The notebook generates:**
 
 - Training accuracy versus validation accuracy.
 - Training loss versus validation loss.
