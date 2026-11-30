@@ -300,7 +300,7 @@ model.fit(
 
 ## 📈 Model Evaluation
 
-The project evaluates classification performance using several techniques.
+**The project evaluates classification performance using several techniques.**
 
 ### 1. Accuracy Analysis
 
