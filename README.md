@@ -294,7 +294,7 @@ model.fit(
 - Training loss.
 - Validation loss.
 
-These values are used to visualize model learning behavior.
+**These values are used to visualize model learning behavior.**
 
 ---
 
