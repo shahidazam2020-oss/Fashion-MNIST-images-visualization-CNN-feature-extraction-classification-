@@ -287,7 +287,7 @@ model.fit(
 | Validation Data | Test images and labels |
 | Evaluation Metric | Accuracy |
 
-During training, the model records:
+**During training, the model records:**
 
 - Training accuracy.
 - Validation accuracy.
