@@ -206,7 +206,7 @@ test_images = test_images / 255.0
 
 ## 🧠 CNN Architecture
 
-The project implements a Convolutional Neural Network using TensorFlow/Keras.
+**The project implements a Convolutional Neural Network using TensorFlow/Keras.**
 
 CNNs are particularly useful for image classification because they can automatically learn spatial features from image data.
 
