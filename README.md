@@ -92,7 +92,7 @@
 
 ## 🎯 Project Objectives
 
-The primary objectives of this project are:
+**The primary objectives of this project are:**
 
 1. Understand the Fashion-MNIST dataset and its structure.
 2. Visualize grayscale fashion images.
