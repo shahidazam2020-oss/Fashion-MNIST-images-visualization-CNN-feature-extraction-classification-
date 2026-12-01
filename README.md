@@ -440,7 +440,7 @@ jupyter notebook
 
 ## ⚠️ Limitations
 
-Some limitations of the current implementation include:
+**Some limitations of the current implementation include:**
 
 - The model uses a relatively simple CNN architecture.
 - The images have a low resolution of 28 × 28 pixels.
