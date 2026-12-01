@@ -354,7 +354,7 @@ The project visualizes the confusion matrix using a Seaborn heatmap.
 | Validation Loss | Examine generalization behavior |
 | Confusion Matrix | Analyze classification errors |
 
-These visualizations make the model's learning process easier to understand and interpret.
+**These visualizations make the model's learning process easier to understand and interpret.**
 
 ---
 
