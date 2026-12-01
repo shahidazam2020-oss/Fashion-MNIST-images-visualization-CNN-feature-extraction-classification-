@@ -531,7 +531,7 @@ To contribute:
 
 **No dedicated license file is currently listed in this repository.**
 
-Please contact the repository owner before redistributing or reusing the project.
+**Please contact the repository owner before redistributing or reusing the project.**
 
 ---
 
