@@ -434,7 +434,7 @@ jupyter notebook
 9. Generate learning curves.
 10. Evaluate predictions using the confusion matrix.
 
-The Fashion-MNIST dataset is downloaded through TensorFlow/Keras when it is not already available locally.
+**The Fashion-MNIST dataset is downloaded through TensorFlow/Keras when it is not already available locally.**
 
 ---
 
