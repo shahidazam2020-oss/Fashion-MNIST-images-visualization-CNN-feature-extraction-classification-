@@ -360,7 +360,7 @@ The project visualizes the confusion matrix using a Seaborn heatmap.
 
 ## 📂 Repository Structure
 
-The repository currently contains the following main files:
+**The repository currently contains the following main files:**
 
 ```text
 Fashion-MNIST-images-visualization-CNN-feature-extraction-classification-/
