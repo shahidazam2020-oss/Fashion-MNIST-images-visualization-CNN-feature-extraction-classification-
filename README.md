@@ -461,7 +461,7 @@ jupyter notebook
 
 ## 🔮 Future Improvements
 
-Potential improvements include:
+**Potential improvements include:**
 
 - [ ] Add a dedicated validation dataset.
 - [ ] Evaluate the final model on an untouched test dataset.
