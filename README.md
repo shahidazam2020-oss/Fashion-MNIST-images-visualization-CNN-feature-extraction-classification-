@@ -455,7 +455,7 @@ jupyter notebook
 
 **Keep the official Fashion-MNIST test dataset separate and use it only for final evaluation.**
 
-This helps prevent information from the test set influencing model development.
+**This helps prevent information from the test set influencing model development.**
 
 ---
 
