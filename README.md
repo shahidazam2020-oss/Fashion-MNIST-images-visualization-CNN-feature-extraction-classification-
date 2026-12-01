@@ -523,7 +523,7 @@ To contribute:
 3. Implement your changes.
 4. Submit a pull request.
 
-You can also report issues or suggest improvements through GitHub Issues.
+**You can also report issues or suggest improvements through GitHub Issues.**
 
 ---
 
