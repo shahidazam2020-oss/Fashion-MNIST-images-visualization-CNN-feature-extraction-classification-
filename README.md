@@ -342,7 +342,7 @@ The project visualizes the confusion matrix using a Seaborn heatmap.
 
 ## 📊 Visualization and Analysis
 
-The project includes several visualization components.
+**The project includes several visualization components.**
 
 | Visualization | Purpose |
 |---|---|
