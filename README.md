@@ -451,7 +451,7 @@ jupyter notebook
 
 ### Important Evaluation Recommendation
 
-For a more reliable experimental setup, divide the original training data into training and validation subsets.
+**For a more reliable experimental setup, divide the original training data into training and validation subsets.**
 
 Keep the official Fashion-MNIST test dataset separate and use it only for final evaluation.
 
