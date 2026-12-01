@@ -323,7 +323,7 @@ model.fit(
 
 **A confusion matrix provides a detailed comparison between actual and predicted class labels.**
 
-It helps identify:
+**It helps identify:**
 
 - Correctly classified fashion images.
 - Incorrect predictions.
