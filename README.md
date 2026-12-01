@@ -547,6 +547,6 @@ To contribute:
 
 **Built with Python, TensorFlow, Keras, and CNNs.**
 
-*Exploring computer vision through deep learning.*
+**Exploring computer vision through deep learning.**
 
 </div>
