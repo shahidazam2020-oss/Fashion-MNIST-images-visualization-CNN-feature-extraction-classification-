@@ -487,7 +487,7 @@ Potential improvements include:
 MS Computer Science with specialization in Artificial Intelligence  
 Institute of Management Sciences, Peshawar, Pakistan.
 
-My interests include artificial intelligence, machine learning, deep learning, computer vision, Python development, and research-oriented computing projects.
+**My interests include artificial intelligence, machine learning, deep learning, computer vision, Python development, and research-oriented computing projects.**
 
 This project represents practical exploration of CNN-based feature learning and multiclass image classification.
 
