@@ -334,7 +334,7 @@ The project visualizes the confusion matrix using a Seaborn heatmap.
 
 ### 5. Model Comparison
 
-The notebook also compares the original and normalized-model experiments through their training and validation accuracy and loss.
+**The notebook also compares the original and normalized-model experiments through their training and validation accuracy and loss.**
 
 **Note:** Actual numerical performance results should be added after running the notebook and verifying its final outputs.
 
