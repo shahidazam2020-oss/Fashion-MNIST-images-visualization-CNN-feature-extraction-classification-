@@ -492,7 +492,7 @@ Institute of Management Sciences, Peshawar, Pakistan.
 **This project represents practical exploration of CNN-based feature learning and multiclass image classification.**
 
 ### 🔬 Research Interests
-`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Healthcare AI`
+`Artificial Intelligence` · `Machine Learning` · `Deep Learning` · `Healthcare AI` · `Predictive Modeling`
 
 ---
 
