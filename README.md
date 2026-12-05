@@ -491,6 +491,9 @@ Institute of Management Sciences, Peshawar, Pakistan.
 
 **This project represents practical exploration of CNN-based feature learning and multiclass image classification.**
 
+### 🔬 Research Interests
+
+
 ---
 
 ## 🌐 Connect With Me
